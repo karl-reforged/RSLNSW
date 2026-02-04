@@ -1,0 +1,1169 @@
+{
+  "metadata": {
+    "title": "RSL Sub-Branches and Clubs in NSW",
+    "description": "Comprehensive list of RSL Sub-Branches and RSL Clubs in New South Wales, Australia",
+    "last_updated": "2026-02-04",
+    "total_sub_branches_nsw": "315+",
+    "source_urls": [
+      "https://rslnsw.org.au/get-involved/find-a-sub-branch/",
+      "https://rslservicesclubs.com.au/membership/member-clubs-directory/",
+      "https://www.clubsofaustralia.com.au/clubs-in-new-south-wales-82/"
+    ],
+    "note": "RSL Sub-Branches and RSL Clubs are separate entities. Sub-Branches are charitable organizations supporting veterans, while Clubs are licensed hospitality venues. Some may be co-located."
+  },
+  "regions": {
+    "sydney_metropolitan": {
+      "sydney_cbd": [
+        {
+          "name": "City of Sydney RSL",
+          "type": "club",
+          "address": "565 George Street, Sydney NSW 2000",
+          "phone": null,
+          "website": null
+        }
+      ],
+      "eastern_suburbs": [
+        {
+          "name": "Bondi Junction-Waverley RSL Sub-Branch",
+          "type": "sub-branch",
+          "address": "1-9 Gray Street, Bondi Junction NSW 2022",
+          "phone": null,
+          "website": null
+        },
+        {
+          "name": "Eastern Suburbs RSL Sub-Branch",
+          "type": "sub-branch",
+          "address": "213 Bronte Road, Waverley NSW 2024",
+          "phone": null,
+          "website": null
+        },
+        {
+          "name": "North Bondi RSL Club",
+          "type": "club",
+          "address": "North Bondi NSW 2026",
+          "phone": null,
+          "website": null
+        },
+        {
+          "name": "Coogee Legion Ex-Service Club",
+          "type": "club",
+          "address": "Coogee NSW 2034",
+          "phone": null,
+          "website": null
+        }
+      ],
+      "inner_west": [
+        {
+          "name": "Canterbury-Hurlstone Park RSL Club",
+          "type": "club",
+          "address": "20-26 Canterbury Road, Hurlstone Park NSW 2193",
+          "phone": null,
+          "website": null
+        },
+        {
+          "name": "Ashfield RSL Club",
+          "type": "club",
+          "address": "Ashfield NSW 2131",
+          "phone": null,
+          "website": null
+        },
+        {
+          "name": "Concord RSL & Community Club",
+          "type": "club",
+          "address": "Nirranda Street, Concord West NSW 2138",
+          "phone": null,
+          "website": null
+        },
+        {
+          "name": "Drummoyne RSL Memorial & Community Club",
+          "type": "club",
+          "address": "162 Victoria Road, Drummoyne NSW 2047",
+          "phone": null,
+          "website": null
+        },
+        {
+          "name": "Burwood RSL",
+          "type": "club",
+          "address": "96 Shaftesbury Road, Burwood NSW 2134",
+          "phone": null,
+          "website": null
+        },
+        {
+          "name": "The Lakemba Club",
+          "type": "club",
+          "address": "Lakemba NSW 2195",
+          "phone": null,
+          "website": null
+        }
+      ],
+      "northern_beaches": [
+        {
+          "name": "Dee Why RSL Club",
+          "type": "club",
+          "address": "932 Pittwater Road, Dee Why NSW 2099",
+          "phone": null,
+          "website": "https://deewhyrsl.com.au/"
+        },
+        {
+          "name": "Collaroy Beach Club (formerly Collaroy RSL)",
+          "type": "club",
+          "address": "Collaroy Beach NSW 2097",
+          "phone": null,
+          "website": null
+        },
+        {
+          "name": "Harbord Diggers Memorial Club",
+          "type": "club",
+          "address": "Freshwater NSW 2096",
+          "phone": null,
+          "website": null
+        },
+        {
+          "name": "Manly War Memorial Club",
+          "type": "club",
+          "address": "Manly NSW 2095",
+          "phone": null,
+          "website": null
+        },
+        {
+          "name": "North Manly/Brookvale RSL Sub-Branch",
+          "type": "sub-branch",
+          "address": "Brookvale NSW 2100",
+          "phone": null,
+          "website": null
+        },
+        {
+          "name": "Forestville RSL",
+          "type": "club",
+          "address": "22 Melwood Avenue, Forestville NSW 2087",
+          "phone": null,
+          "website": null
+        },
+        {
+          "name": "Balgowlah RSL Memorial Club",
+          "type": "club",
+          "address": "30-38 Ethel Street, Seaforth NSW 2092",
+          "phone": null,
+          "website": null
+        },
+        {
+          "name": "Narrabeen RSL Club",
+          "type": "club",
+          "address": "116 Nareen Parade, North Narrabeen NSW 2101",
+          "phone": null,
+          "website": null
+        },
+        {
+          "name": "Avalon Beach RSL Club",
+          "type": "club",
+          "address": "Avalon Beach NSW 2107",
+          "phone": null,
+          "website": null
+        }
+      ],
+      "north_shore": [
+        {
+          "name": "North Sydney RSL",
+          "type": "club",
+          "address": "St Leonards Park, Ridge Street, North Sydney NSW 2060",
+          "phone": null,
+          "website": "https://northscollective.com.au/north-sydney-rsl/"
+        },
+        {
+          "name": "Club Willoughby",
+          "type": "club",
+          "address": "Willoughby NSW 2068",
+          "phone": null,
+          "website": null
+        },
+        {
+          "name": "Gladesville RSL",
+          "type": "club",
+          "address": "Gladesville NSW 2111",
+          "phone": null,
+          "website": null
+        },
+        {
+          "name": "North Ryde RSL",
+          "type": "club",
+          "address": "North Ryde NSW 2113",
+          "phone": null,
+          "website": "https://northrydersl.com.au/"
+        },
+        {
+          "name": "Hornsby RSL",
+          "type": "club",
+          "address": "4 High Street, Hornsby NSW 2077",
+          "phone": null,
+          "website": null
+        },
+        {
+          "name": "Berowra RSL",
+          "type": "club",
+          "address": "997 Pacific Highway, Berowra NSW 2081",
+          "phone": null,
+          "website": null
+        },
+        {
+          "name": "Galston Club",
+          "type": "club",
+          "address": "Galston NSW 2159",
+          "phone": null,
+          "website": null
+        },
+        {
+          "name": "Glenorie RSL",
+          "type": "club",
+          "address": "3 Post Office Road, Glenorie NSW 2157",
+          "phone": null,
+          "website": null
+        }
+      ],
+      "parramatta_hills": [
+        {
+          "name": "City of Parramatta RSL Sub-Branch",
+          "type": "sub-branch",
+          "address": "Parramatta NSW 2150",
+          "phone": null,
+          "website": null
+        },
+        {
+          "name": "City of Parramatta Returned Ex-servicemen's Club",
+          "type": "club",
+          "address": "2 Macquarie Street, Parramatta NSW 2150",
+          "phone": null,
+          "website": null
+        },
+        {
+          "name": "Castle Hill RSL Club",
+          "type": "club",
+          "address": "Castle Hill NSW 2154",
+          "phone": null,
+          "website": null
+        },
+        {
+          "name": "Granville RSL Sub-Branch Club",
+          "type": "club",
+          "address": "Memorial Drive, Granville NSW 2142",
+          "phone": null,
+          "website": null
+        },
+        {
+          "name": "Merrylands RSL",
+          "type": "club",
+          "address": "8/12 Miller Street, Merrylands NSW 2160",
+          "phone": null,
+          "website": null
+        }
+      ],
+      "western_sydney": [
+        {
+          "name": "City of Blacktown RSL Sub-Branch",
+          "type": "sub-branch",
+          "address": "PO Box 6189, Blacktown NSW 2148",
+          "phone": null,
+          "website": null
+        },
+        {
+          "name": "Blacktown RSL",
+          "type": "club",
+          "address": "Second Avenue, Blacktown NSW 2148",
+          "phone": null,
+          "website": null
+        },
+        {
+          "name": "Rooty Hill RSL",
+          "type": "club",
+          "address": "Rooty Hill NSW 2766",
+          "phone": null,
+          "website": null,
+          "notes": "Largest licensed club in NSW"
+        },
+        {
+          "name": "St Marys RSL",
+          "type": "club",
+          "address": "Hall Street, St Marys NSW 2760",
+          "phone": null,
+          "website": null
+        },
+        {
+          "name": "City of Penrith RSL Sub-Branch",
+          "type": "sub-branch",
+          "address": "Penrith NSW 2750",
+          "phone": null,
+          "website": "https://penrithrslsubbranch.org.au/"
+        },
+        {
+          "name": "Penrith RSL Club",
+          "type": "club",
+          "address": "Penrith NSW 2750",
+          "phone": null,
+          "website": null
+        },
+        {
+          "name": "Auburn RSL Club",
+          "type": "club",
+          "address": "33 Northumberland Road, Auburn NSW 2144",
+          "phone": null,
+          "website": null
+        },
+        {
+          "name": "Auburn RSL Sub-Branch",
+          "type": "sub-branch",
+          "address": "Suite 7, Ground Floor, Auburn Business Centre, 1-5 Harrow Road, Auburn NSW 2144",
+          "phone": null,
+          "website": null
+        },
+        {
+          "name": "Auburn Lidcombe RSL Youth Club",
+          "type": "club",
+          "address": "Church Street, Lidcombe NSW 2141",
+          "phone": null,
+          "website": null
+        },
+        {
+          "name": "Chester Hill-Carramar RSL Club",
+          "type": "club",
+          "address": "Cnr Chester Hill Road & Proctor Parade, Chester Hill NSW 2162",
+          "phone": null,
+          "website": null
+        },
+        {
+          "name": "City of Fairfield RSL Club",
+          "type": "club",
+          "address": "Fairfield NSW 2165",
+          "phone": null,
+          "website": null
+        },
+        {
+          "name": "Smithfield RSL",
+          "type": "club",
+          "address": "Cnr Cumberland Highway & Neville Street, Smithfield NSW 2164",
+          "phone": null,
+          "website": null
+        }
+      ],
+      "south_western_sydney": [
+        {
+          "name": "Bankstown RSL",
+          "type": "club",
+          "address": "32 Kitchener Parade, Bankstown NSW 2200",
+          "phone": null,
+          "website": "https://bankstownrsl.com.au/"
+        },
+        {
+          "name": "Bass Hill RSL",
+          "type": "club",
+          "address": "PO Box 7019, Bass Hill Plaza NSW 2197",
+          "phone": null,
+          "website": null
+        },
+        {
+          "name": "Belfield RSL Sub-Branch Club",
+          "type": "club",
+          "address": "Cnr Persic & Bazentin Streets, Belfield NSW 2191",
+          "phone": null,
+          "website": null
+        },
+        {
+          "name": "Campbelltown RSL Club",
+          "type": "club",
+          "address": "Campbelltown NSW 2560",
+          "phone": null,
+          "website": null
+        },
+        {
+          "name": "Ingleburn RSL Club",
+          "type": "club",
+          "address": "70 Chester Road, Ingleburn NSW 2565",
+          "phone": null,
+          "website": null
+        },
+        {
+          "name": "Club Rivers (Riverwood)",
+          "type": "club",
+          "address": "Riverwood NSW 2210",
+          "phone": null,
+          "website": null
+        }
+      ],
+      "st_george_sutherland": [
+        {
+          "name": "Arncliffe RSL",
+          "type": "club",
+          "address": "Wollongong Road, Arncliffe NSW 2205",
+          "phone": null,
+          "website": null
+        },
+        {
+          "name": "Sans Souci RSL",
+          "type": "club",
+          "address": "Ramsgate Road and Chuter Avenue, Sans Souci NSW 2219",
+          "phone": null,
+          "website": null
+        },
+        {
+          "name": "Kingsgrove RSL Sub-Branch",
+          "type": "sub-branch",
+          "address": "Kingsgrove NSW 2208",
+          "phone": null,
+          "website": null
+        },
+        {
+          "name": "South Hurstville RSL Club",
+          "type": "club",
+          "address": "South Hurstville NSW 2221",
+          "phone": null,
+          "website": null
+        },
+        {
+          "name": "Oatley RSL & Community Club",
+          "type": "club",
+          "address": "23 Letitia Street, Oatley NSW 2223",
+          "phone": null,
+          "website": "https://oatleyrslsubbranch.com.au/"
+        },
+        {
+          "name": "Heathcote RSL Sub-Branch",
+          "type": "sub-branch",
+          "address": "Club Heathcote, 24 Oliver Street, Heathcote NSW 2233",
+          "phone": null,
+          "website": null
+        },
+        {
+          "name": "Cronulla RSL Memorial Club",
+          "type": "club",
+          "address": "Cronulla NSW 2230",
+          "phone": null,
+          "website": "https://www.cronullarsl.com.au/",
+          "notes": "30,000+ members"
+        },
+        {
+          "name": "Miranda RSL",
+          "type": "club",
+          "address": "Miranda NSW 2228",
+          "phone": null,
+          "website": null
+        }
+      ]
+    },
+    "blue_mountains": [
+      {
+        "name": "Blue Mountains District Council of Sub-Branches",
+        "type": "district-council",
+        "address": "Blue Mountains NSW",
+        "phone": null,
+        "website": null
+      },
+      {
+        "name": "Katoomba RSL Sub-Branch",
+        "type": "sub-branch",
+        "address": "PO Box 57, Katoomba NSW 2780",
+        "meeting_location": "Katoomba RSL Club, 86 Lurline Street, Katoomba",
+        "meeting_time": "4th Sunday of month at 11:00am",
+        "email": "subbranch@katoombarsl.com.au",
+        "website": "https://katoombarsl.com.au/"
+      }
+    ],
+    "central_coast": [
+      {
+        "name": "Davistown RSL Club Ltd",
+        "type": "club",
+        "address": "19 Murna Road, Davistown NSW 2251",
+        "phone": null,
+        "website": "https://davistownrsl.com.au/"
+      },
+      {
+        "name": "Doyalson-Wyee RSL Club",
+        "type": "club",
+        "address": "1 Pacific Highway, Doyalson NSW 2262",
+        "phone": null,
+        "website": null
+      },
+      {
+        "name": "Gosford RSL Club & Galaxy Motel",
+        "type": "club",
+        "address": "26 Central Coast Highway, Gosford NSW 2250",
+        "phone": null,
+        "website": null
+      },
+      {
+        "name": "Ourimbah-Lisarow RSL Club Ltd",
+        "type": "club",
+        "address": "Pacific Highway, Ourimbah NSW 2258",
+        "phone": null,
+        "website": null
+      },
+      {
+        "name": "Toukley RSL Club",
+        "type": "club",
+        "address": "Holmes Avenue, Toukley NSW 2263",
+        "phone": null,
+        "website": null
+      },
+      {
+        "name": "Wyong RSL Sub-Branch Club",
+        "type": "club",
+        "address": "Wyong NSW 2259",
+        "phone": null,
+        "website": null
+      },
+      {
+        "name": "Ettalong Diggers",
+        "type": "club",
+        "address": "Ettalong Beach NSW 2257",
+        "phone": null,
+        "website": "https://www.ettalongdiggers.com/",
+        "notes": "Serving the Central Coast community for over 80 years"
+      }
+    ],
+    "hunter": [
+      {
+        "name": "Newcastle RSL Sub-Branch",
+        "type": "sub-branch",
+        "address": "48 Baker Street, Mayfield NSW 2304",
+        "meeting_time": "3rd Monday of every month",
+        "phone": null,
+        "website": "https://www.newcastlersl.org.au/"
+      },
+      {
+        "name": "City of Newcastle RSL Sub-Branch",
+        "type": "sub-branch",
+        "address": "PO Box 740, Newcastle NSW 2300",
+        "meeting_location": "48 Baker Street, Mayfield",
+        "phone": null,
+        "website": null
+      },
+      {
+        "name": "Cardiff RSL Club",
+        "type": "club",
+        "address": "Corner Munibung Road, Cardiff NSW 2285",
+        "phone": null,
+        "website": "https://cardiffrsl.com.au/"
+      },
+      {
+        "name": "The Gallipoli Legion Club Ltd",
+        "type": "club",
+        "address": "Hunter Region NSW",
+        "phone": null,
+        "website": null
+      },
+      {
+        "name": "Singleton Returned Servicemen's Club",
+        "type": "club",
+        "address": "Singleton NSW 2330",
+        "phone": null,
+        "website": null
+      },
+      {
+        "name": "Lambton-New Lambton RSL Sub-Branch",
+        "type": "sub-branch",
+        "address": "Lambton Bowling Club, 51 Karoola Road, Lambton NSW 2305",
+        "meeting_time": "2nd Sunday of each month at 10:00am",
+        "phone": null,
+        "website": null
+      },
+      {
+        "name": "Kurri Kurri RSL Sub-Branch",
+        "type": "sub-branch",
+        "address": "3 Tarro Street, Kurri Kurri NSW 2327",
+        "phone": null,
+        "website": null
+      }
+    ],
+    "lake_macquarie": [
+      {
+        "name": "Swansea RSL Club",
+        "type": "club",
+        "address": "Swansea NSW 2281",
+        "phone": null,
+        "website": "https://swansearslclub.com/",
+        "notes": "Lake Macquarie Business Award winner for Licensed Club 4 years running"
+      },
+      {
+        "name": "Pelican RSL Club",
+        "type": "club",
+        "address": "Marks Point, Lake Macquarie NSW 2280",
+        "phone": null,
+        "website": null
+      },
+      {
+        "name": "South Lake Macquarie RSL Sub-Branch",
+        "type": "sub-branch",
+        "address": "Lake Macquarie NSW",
+        "phone": null,
+        "website": null
+      },
+      {
+        "name": "Warners Bay RSL Sub-Branch",
+        "type": "sub-branch",
+        "address": "Warners Bay Sports Club, 7 Charles Street, Warners Bay NSW 2282",
+        "phone": null,
+        "website": null
+      },
+      {
+        "name": "Karuah RSL Sub-Branch",
+        "type": "sub-branch",
+        "address": "Karuah RSL Club, 436 Tarean Road, Karuah NSW 2324",
+        "meeting_time": "3rd Saturday of each month at 10:30am",
+        "phone": null,
+        "website": null
+      },
+      {
+        "name": "Tilligerry RSL Sports Club",
+        "type": "club",
+        "address": "Lemon Tree Passage Road, Tanilba Bay NSW 2319",
+        "phone": null,
+        "website": "https://tilligerryrslsports.com.au/"
+      }
+    ],
+    "illawarra": [
+      {
+        "name": "City Diggers Wollongong",
+        "type": "club",
+        "address": "Wollongong NSW 2500",
+        "phone": null,
+        "website": null
+      },
+      {
+        "name": "Woonona Bulli RSL Memorial Club",
+        "type": "club",
+        "address": "Woonona NSW 2517",
+        "phone": null,
+        "website": null
+      },
+      {
+        "name": "Thirroul RSL Sub-Branch",
+        "type": "sub-branch",
+        "address": "Thirroul NSW 2515",
+        "phone": null,
+        "website": null
+      }
+    ],
+    "south_coast": [
+      {
+        "name": "Shoalhaven Ex-Servicemens Club and Sports Club",
+        "type": "club",
+        "address": "Shoalhaven NSW",
+        "phone": null,
+        "website": null
+      },
+      {
+        "name": "Bomaderry RSL Club",
+        "type": "club",
+        "address": "5 Bunberra Street, Bomaderry NSW 2541",
+        "phone": "(02) 4421 4888",
+        "website": null
+      },
+      {
+        "name": "Batemans Bay RSL Sub-Branch",
+        "type": "sub-branch",
+        "address": "Batemans Bay NSW 2536",
+        "phone": null,
+        "website": null
+      },
+      {
+        "name": "Batemans Bay Soldiers Club",
+        "type": "club",
+        "address": "Batemans Bay NSW 2536",
+        "phone": null,
+        "website": "https://www.baysoldiers.com.au/"
+      },
+      {
+        "name": "Gerringong RSL Sub-Branch",
+        "type": "sub-branch",
+        "address": "RSL Memorial Hall, 115 Belinda Street, Gerringong NSW 2534",
+        "meeting_time": "3rd Monday of each month",
+        "phone": null,
+        "website": null
+      },
+      {
+        "name": "Culburra Beach RSL Sub-Branch",
+        "type": "sub-branch",
+        "address": "Waratah Hall, Fred Evans Lane, Culburra Beach NSW 2540",
+        "phone": null,
+        "website": null
+      },
+      {
+        "name": "Merimbula RSL Sub-Branch",
+        "type": "sub-branch",
+        "address": "Merimbula NSW 2548",
+        "phone": null,
+        "website": "https://merimbularsl.com.au/"
+      },
+      {
+        "name": "Narooma RSL Sub-Branch",
+        "type": "sub-branch",
+        "address": "Narooma NSW 2546",
+        "phone": null,
+        "website": null
+      },
+      {
+        "name": "Bega Valley RSL Sub-Branch",
+        "type": "sub-branch",
+        "address": "Bega NSW 2550",
+        "phone": null,
+        "website": null
+      }
+    ],
+    "southern_highlands": [
+      {
+        "name": "Moss Vale Services Club Ltd",
+        "type": "club",
+        "address": "Cnr Argyle & Yarrawa Street, Moss Vale NSW 2577",
+        "meeting_time": "1st Monday of each month at 3:00pm",
+        "phone": null,
+        "website": null
+      },
+      {
+        "name": "Bowral RSL Sub-Branch",
+        "type": "sub-branch",
+        "address": "Bowral NSW 2576",
+        "phone": null,
+        "website": null
+      }
+    ],
+    "north_coast": [
+      {
+        "name": "Port Macquarie RSL Sub-Branch",
+        "type": "sub-branch",
+        "address": "1 Bay Street, Port Macquarie NSW 2444",
+        "phone": "(02) 6583 2748",
+        "website": "https://www.rslport.org.au/"
+      },
+      {
+        "name": "Kempsey Macleay RSL Sub-Branch",
+        "type": "sub-branch",
+        "address": "1 York Lane, Kempsey NSW 2440",
+        "meeting_location": "RSL Memorial Hall",
+        "meeting_time": "3rd Wednesday of each month at 6:30pm",
+        "phone": null,
+        "website": null,
+        "district": "North Coast District Council"
+      },
+      {
+        "name": "Kempsey Macleay RSL Club",
+        "type": "club",
+        "address": "Kempsey CBD, Macleay River NSW 2440",
+        "phone": null,
+        "website": null
+      },
+      {
+        "name": "Taree RSL & Golf Club",
+        "type": "club",
+        "address": "Taree NSW 2430",
+        "phone": null,
+        "website": null
+      },
+      {
+        "name": "Wauchope RSL Club",
+        "type": "club",
+        "address": "Wauchope NSW 2446",
+        "phone": null,
+        "website": null
+      },
+      {
+        "name": "Dorrigo RSL & Golf Club",
+        "type": "club",
+        "address": "Dorrigo NSW 2453",
+        "phone": null,
+        "website": null
+      },
+      {
+        "name": "Coffs Harbour RSL Club",
+        "type": "club",
+        "address": "Coffs Harbour NSW 2450",
+        "phone": null,
+        "website": null
+      },
+      {
+        "name": "Grafton District Services Club",
+        "type": "club",
+        "address": "Grafton NSW 2460",
+        "phone": null,
+        "website": null
+      }
+    ],
+    "northern_rivers": [
+      {
+        "name": "Ballina RSL Club",
+        "type": "club",
+        "address": "Ballina NSW 2478",
+        "phone": null,
+        "website": null,
+        "notes": "Premier family and community club in the Northern Rivers with views of Richmond River"
+      },
+      {
+        "name": "Lismore RSL Sub-Branch",
+        "type": "sub-branch",
+        "address": "Lismore NSW 2480",
+        "phone": null,
+        "website": null
+      },
+      {
+        "name": "Byron Bay RSL Sub-Branch",
+        "type": "sub-branch",
+        "address": "Byron Bay NSW 2481",
+        "phone": null,
+        "website": null
+      },
+      {
+        "name": "Tweed Heads RSL Sub-Branch",
+        "type": "sub-branch",
+        "address": "Tweed Heads NSW 2485",
+        "phone": null,
+        "website": null
+      },
+      {
+        "name": "Brunswick Heads RSL Sub-Branch",
+        "type": "sub-branch",
+        "address": "Brunswick Heads NSW 2483",
+        "phone": null,
+        "website": null
+      }
+    ],
+    "new_england": [
+      {
+        "name": "Wests Diggers",
+        "type": "club",
+        "address": "New England NSW",
+        "phone": null,
+        "website": null
+      },
+      {
+        "name": "Armidale Ex-Services Memorial Club",
+        "type": "club",
+        "address": "Armidale NSW 2350",
+        "phone": null,
+        "website": null
+      },
+      {
+        "name": "Tamworth RSL Sub-Branch",
+        "type": "sub-branch",
+        "address": "Tamworth NSW 2340",
+        "phone": null,
+        "website": null
+      },
+      {
+        "name": "Inverell Sporties",
+        "type": "club",
+        "address": "Inverell NSW 2360",
+        "phone": null,
+        "website": null
+      },
+      {
+        "name": "Moree Services Club",
+        "type": "club",
+        "address": "Moree NSW 2400",
+        "phone": null,
+        "website": null
+      },
+      {
+        "name": "Glen Innes & District Services Club",
+        "type": "club",
+        "address": "Glen Innes NSW 2370",
+        "phone": null,
+        "website": null
+      }
+    ],
+    "central_west": [
+      {
+        "name": "Dubbo RSL Memorial Club",
+        "type": "club",
+        "address": "Cnr Brisbane Street & Wingewarra Street, Dubbo NSW 2830",
+        "phone": null,
+        "website": null
+      },
+      {
+        "name": "Orange Ex-Services' Club",
+        "type": "club",
+        "address": "Orange NSW 2800",
+        "phone": null,
+        "website": null
+      },
+      {
+        "name": "Bathurst RSL Club Ltd",
+        "type": "club",
+        "address": "Bathurst NSW 2795",
+        "phone": null,
+        "website": null
+      },
+      {
+        "name": "Club Mudgee",
+        "type": "club",
+        "address": "Mudgee NSW 2850",
+        "phone": null,
+        "website": null
+      },
+      {
+        "name": "Gulgong RSL Club Ltd",
+        "type": "club",
+        "address": "Gulgong NSW 2852",
+        "phone": null,
+        "website": null
+      },
+      {
+        "name": "Parkes Services & Citizens Club",
+        "type": "club",
+        "address": "Parkes NSW 2870",
+        "phone": null,
+        "website": null
+      },
+      {
+        "name": "Condobolin RSL Club",
+        "type": "club",
+        "address": "20 McDonnell Street, Condobolin NSW 2877",
+        "phone": null,
+        "website": null
+      },
+      {
+        "name": "Forbes Services Memorial Club Limited",
+        "type": "club",
+        "address": "Forbes NSW 2871",
+        "phone": null,
+        "website": null
+      },
+      {
+        "name": "Canowindra Services and Citizens Club Ltd",
+        "type": "club",
+        "address": "Canowindra NSW 2804",
+        "phone": null,
+        "website": null
+      },
+      {
+        "name": "Trangie United Services Memorial Club",
+        "type": "club",
+        "address": "Trangie NSW 2823",
+        "phone": null,
+        "website": null
+      },
+      {
+        "name": "Narromine United Services Memorial Club",
+        "type": "club",
+        "address": "Narromine NSW 2821",
+        "phone": null,
+        "website": null
+      },
+      {
+        "name": "Wellington Soldiers Memorial Club",
+        "type": "club",
+        "address": "Wellington NSW 2820",
+        "phone": null,
+        "website": null
+      }
+    ],
+    "riverina": [
+      {
+        "name": "Wagga Wagga RSL Sub-Branch",
+        "type": "sub-branch",
+        "address": "Wagga Wagga NSW 2650",
+        "phone": null,
+        "website": null
+      },
+      {
+        "name": "Wagga RSL Club",
+        "type": "club",
+        "address": "Dobbs Street, Wagga Wagga NSW 2650",
+        "phone": null,
+        "website": "https://waggarsl.com.au/",
+        "notes": "Riverina's largest club"
+      },
+      {
+        "name": "Albury RSL",
+        "type": "club",
+        "address": "588 Olive Street, Albury NSW 2640",
+        "phone": null,
+        "website": null
+      },
+      {
+        "name": "Corowa RSL Club",
+        "type": "club",
+        "address": "Corowa NSW 2646",
+        "phone": null,
+        "website": null
+      },
+      {
+        "name": "Griffith Ex-Servicemen's Club",
+        "type": "club",
+        "address": "Griffith NSW 2680",
+        "phone": null,
+        "website": null
+      },
+      {
+        "name": "Leeton Soldiers Club Ltd",
+        "type": "club",
+        "address": "Corner Acacia & Yanco Avenue, Leeton NSW 2705",
+        "phone": null,
+        "website": null
+      },
+      {
+        "name": "Temora Ex-Services Memorial Club",
+        "type": "club",
+        "address": "130 Baker Street, Temora NSW 2666",
+        "phone": null,
+        "website": null
+      },
+      {
+        "name": "Hay Services Club",
+        "type": "club",
+        "address": "Hay NSW 2711",
+        "phone": null,
+        "website": null
+      },
+      {
+        "name": "Narrandera Ex-Servicemens Club Ltd",
+        "type": "club",
+        "address": "Narrandera NSW 2700",
+        "phone": null,
+        "website": null
+      },
+      {
+        "name": "Yanco All Servicemen's Club Ltd",
+        "type": "club",
+        "address": "11 Main Avenue, Yanco NSW 2703",
+        "phone": null,
+        "website": null
+      },
+      {
+        "name": "Batlow RSL Club",
+        "type": "club",
+        "address": "Batlow NSW 2730",
+        "phone": null,
+        "website": null
+      },
+      {
+        "name": "Adelong Services & Citizens Club Ltd",
+        "type": "club",
+        "address": "Adelong NSW 2729",
+        "phone": null,
+        "website": null
+      },
+      {
+        "name": "Goolgowi Ex-Servicemen's Club",
+        "type": "club",
+        "address": "Stipa Street, Goolgowi NSW 2652",
+        "phone": null,
+        "website": null
+      },
+      {
+        "name": "Gundagai District Services Club",
+        "type": "club",
+        "address": "254 Sheridan Street, Gundagai NSW 2722",
+        "phone": null,
+        "website": null
+      },
+      {
+        "name": "Coolamon Sport & Recreation Club",
+        "type": "club",
+        "address": "Lewis Street, Coolamon NSW 2701",
+        "phone": null,
+        "website": null
+      },
+      {
+        "name": "Junee RSL Sub-Branch",
+        "type": "sub-branch",
+        "address": "Junee NSW 2663",
+        "phone": null,
+        "website": null
+      },
+      {
+        "name": "Jerilderie RSL Sub-Branch",
+        "type": "sub-branch",
+        "address": "Jerilderie NSW 2716",
+        "phone": null,
+        "website": null
+      },
+      {
+        "name": "Howlong RSL Sub-Branch",
+        "type": "sub-branch",
+        "address": "Howlong NSW 2643",
+        "phone": null,
+        "website": null
+      },
+      {
+        "name": "Berrigan RSL Sub-Branch",
+        "type": "sub-branch",
+        "address": "Berrigan RSL Club, 60-70 Jerilderie Street, Berrigan NSW 2712",
+        "phone": null,
+        "website": null
+      },
+      {
+        "name": "Maxwell RSL Sub-Branch",
+        "type": "sub-branch",
+        "address": "16a West Street, Maxwell NSW 2650",
+        "phone": null,
+        "website": null
+      }
+    ],
+    "far_west": [
+      {
+        "name": "Broken Hill RSL Sub-Branch",
+        "type": "sub-branch",
+        "address": "Broken Hill NSW 2880",
+        "phone": null,
+        "website": null,
+        "notes": "Falls under RSL South Australia, Northern Territory & Broken Hill jurisdiction"
+      },
+      {
+        "name": "Broken Hill RSL Club",
+        "type": "club",
+        "address": "Broken Hill NSW 2880",
+        "phone": null,
+        "website": null
+      },
+      {
+        "name": "Ivanhoe RSL Club",
+        "type": "club",
+        "address": "Ivanhoe NSW 2878",
+        "phone": null,
+        "website": null,
+        "notes": "Air-conditioned with welcoming bar for locals and travellers"
+      },
+      {
+        "name": "Cobar RSL Sub-Branch",
+        "type": "sub-branch",
+        "address": "Cobar NSW 2835",
+        "phone": null,
+        "website": null
+      }
+    ],
+    "other_sub_branches": [
+      {
+        "name": "Combined Services RSL Sub-Branch",
+        "type": "sub-branch",
+        "address": "NSW",
+        "phone": null,
+        "website": null,
+        "acnc_registered": true
+      },
+      {
+        "name": "Botany RSL Sub-Branch",
+        "type": "sub-branch",
+        "address": "Botany NSW 2019",
+        "phone": null,
+        "website": null
+      },
+      {
+        "name": "Boorowa RSL Sub-Branch",
+        "type": "sub-branch",
+        "address": "Boorowa NSW 2586",
+        "phone": null,
+        "website": null
+      },
+      {
+        "name": "Adamina RSL Sub-Branch",
+        "type": "sub-branch",
+        "address": "School of Arts Memorial Hall, Denison Street, Adaminaby NSW 2629",
+        "phone": null,
+        "website": null
+      }
+    ]
+  },
+  "rsl_nsw_head_office": {
+    "name": "RSL NSW Head Office",
+    "address": "ANZAC House, 245 Castlereagh Street, Sydney NSW 2000",
+    "phone": "(02) 9264 8188",
+    "email": "support@rslnsw.org.au",
+    "website": "https://rslnsw.org.au/"
+  }
+}
